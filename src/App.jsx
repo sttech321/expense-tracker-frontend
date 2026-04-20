@@ -373,7 +373,7 @@ function App() {
     <main className="app-shell">
       <section className="hero-panel">
         <div className="hero-copy">
-          <p className="eyebrow">Client-ready expense tracker</p>
+          <p className="eyebrow">Expense Tracker</p>
           <h1>Keep every expense list clear, polished, and presentation-ready.</h1>
           <p className="hero-text">
             Build separate lists for teams, trips, or monthly budgets, then add
